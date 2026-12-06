@@ -1,6 +1,16 @@
 
-.DS_Store
-output.txt
-*.out
-demo
+# Compiled executables
+/array
+/2Darray
+/string
+/demo
+
+# macOS debug files
 *.dSYM/
+
+# Temporary input/output
+/input.txt
+/output.txt
+
+# macOS files
+.DS_Store
